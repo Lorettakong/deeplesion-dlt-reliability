@@ -43,7 +43,3 @@ To inspect results without rerunning, open the CSV files below.
 ## Data and licences
 
 See `DATA_SOURCES.md`. Code: MIT. Trajectories and predictions derived from DLT: CC BY-SA 4.0.
-
-## AI use
-
-Claude (Anthropic) was used to audit, write and run code in this release. See the manuscript for details.
