@@ -2,7 +2,7 @@
 
 Code, derived data and numerical results for the manuscript of the same title (Lingfei Kong). Release v2.0.0.
 
-This release replaces the code of the preprint arXiv:2609.21197, which is kept under the tag `preprint-v1` (commit 815aa3e). The preprint read the DLT lesion diameters as millimetres although they are pixels, and used one test split. Do not use its numbers.
+This release replaces the code of the preprint arXiv:2609.21197, which is kept in the branch `preprint-v1` (commit 815aa3e). The preprint read the DLT lesion diameters as millimetres although they are pixels, and used one test split. Do not use its numbers.
 
 ## Run
 
