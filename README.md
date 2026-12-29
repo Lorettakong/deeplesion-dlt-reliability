@@ -1,6 +1,6 @@
 # Lesion-size forecasting from sparse longitudinal CT: a benchmark against the last-observation baseline
 
-Code, derived data and numerical results for the manuscript of the same title (Lingfei Kong). Release v2.0.0.
+Code, derived data and numerical results for the manuscript of the same title (Lingfei Kong). Release v2.0.1.
 
 This release replaces the code of the preprint arXiv:2609.21197, which is kept in the branch `preprint-v1` (commit 815aa3e). The preprint read the DLT lesion diameters as millimetres although they are pixels, and used one test split. Do not use its numbers.
 
