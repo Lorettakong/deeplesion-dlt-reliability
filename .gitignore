@@ -4,22 +4,14 @@
 .venv/
 __pycache__/
 *.py[cod]
-*.egg-info/
-.pytest_cache/
 .ipynb_checkpoints/
 
-# Third-party/raw data should not be committed.
+# third-party input files: fetched by scripts/fetch_data.py
+data/deeplesion_dlt/
 data/raw/
-data/deeplesion/
-data/dlt/
-outputs_deeplesion_longitudinal/
 
-# Local rerun snapshots and auxiliary analyses.
-outputs_nlstt_adaptive_uq_paper/*_backup_*/
-outputs_nlstt_adaptive_uq_paper/experiment1_progressive_followup_auxiliary/
+# large binary intermediates; the same predictions are in results_cv/predictions_*.csv.gz
+results_cv/*.pkl
+results_cv/supp/*.pkl
 
-# Large trained model artifacts.
-*.pt
-*.pth
-*.ckpt
-*.log
+.done/

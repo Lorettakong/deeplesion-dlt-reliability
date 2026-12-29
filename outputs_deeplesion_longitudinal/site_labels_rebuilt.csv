@@ -1,0 +1,206 @@
+trajectory_id,body_region_group,matched_lesions,labelled_lesions,terms
+DLT_TRAJ_000001,abdomen_or_liver,21,5,abdomen|enlargement|hilum|kidney|lymph node|lymphadenopathy|mass|paraaortic|retroperitoneum|retroperitoneum lymph node
+DLT_TRAJ_000002,abdomen_or_liver,20,5,abdomen|infiltrate|mass|pancreas|retroperitoneum|soft tissue|upper abdomen
+DLT_TRAJ_000003,chest_or_lung,20,12,airway|cancer|chest|enlargement|lymph node|lymphadenopathy|mass|mediastinum|mediastinum lymph node|metastasis|nodule|superior mediastinum|trachea
+DLT_TRAJ_000004,abdomen_or_liver,17,11,abdomen|hypoattenuation|liver|liver mass|mass|upper abdomen
+DLT_TRAJ_000005,abdomen_or_liver,17,10,abdomen|blood vessel|iliac lymph node|lymph node|muscle|paraspinal|paraspinal muscle|pelvis|pelvis lymph node|psoas muscle|retroperitoneum|retroperitoneum lymph node
+DLT_TRAJ_000006,abdomen_or_liver,16,2,abdomen|enlargement|hypoattenuation|lymph node|lymphadenopathy|mesentery
+DLT_TRAJ_000007,other,14,6,bone|mass|nodule|pelvic wall|pelvis|sacrum|soft tissue|spine
+DLT_TRAJ_000008,chest_or_lung,14,5,cardiophrenic|chest|hypoattenuation|mass|mediastinum|pericardium
+DLT_TRAJ_000009,other,12,8,bone|calcified|indistinct|mass|nodule|pelvic wall|pelvis|sacrum|soft tissue|soft tissue attenuation|spine
+DLT_TRAJ_000010,chest_or_lung,11,11,cavitary|chest|lung|mass|nodule|right lower lobe|right lung|right mid lung
+DLT_TRAJ_000011,abdomen_or_liver,11,6,abdomen|hypoattenuation|liver|upper abdomen
+DLT_TRAJ_000012,abdomen_or_liver,11,8,abdomen|blood vessel|chest|hemangioma|hypoattenuation|liver|lung|lung nodule|nodule|noncalcified|upper abdomen
+DLT_TRAJ_000013,chest_or_lung,10,5,axilla|axilla lymph node|chest|chest wall|lymph node
+DLT_TRAJ_000014,abdomen_or_liver,10,3,abdomen|retroperitoneum|thickening
+DLT_TRAJ_000015,abdomen_or_liver,10,3,abdomen|retroperitoneum|thickening
+DLT_TRAJ_000016,chest_or_lung,10,8,chest|enlargement|hilum|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|necrosis
+DLT_TRAJ_000017,chest_or_lung,10,8,chest|large|left lower lobe|left lung|lung|lung mass|lung nodule|mass|nodule
+DLT_TRAJ_000018,abdomen_or_liver,10,8,abdomen|calcified|heterogeneous|large|liver|liver mass|mass|upper abdomen
+DLT_TRAJ_000019,chest_or_lung,9,9,breast|chest|chest wall|lung|lung nodule|lymph node|nodule|pleura
+DLT_TRAJ_000020,chest_or_lung,9,9,breast|chest|chest wall|nodule|pleura
+DLT_TRAJ_000021,chest_or_lung,9,3,bone|chest|chest wall|expansile|lucent|lymph node|rib
+DLT_TRAJ_000022,chest_or_lung,9,8,breast|calcified|chest|fluid|heterogeneous|mass|soft tissue attenuation
+DLT_TRAJ_000023,chest_or_lung,9,5,chest|hilum|large|left lower lobe|left lung|lung|lung mass|mass|perihilar|soft tissue|spiculated
+DLT_TRAJ_000024,chest_or_lung,9,8,chest|left lower lobe|left lung|lung|lung nodule|nodule|scar
+DLT_TRAJ_000025,other,9,6,aorta|blood vessel|lymph node
+DLT_TRAJ_000026,chest_or_lung,9,9,chest|enlargement|large|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|paraaortic
+DLT_TRAJ_000027,chest_or_lung,9,9,anterior mediastinum|chest|chest wall|mass|mediastinum|subcutaneous
+DLT_TRAJ_000028,abdomen_or_liver,9,4,abdomen|blood vessel|hemangioma|hypoattenuation|indistinct|liver|upper abdomen
+DLT_TRAJ_000029,chest_or_lung,9,6,chest|enlargement|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node
+DLT_TRAJ_000030,chest_or_lung,9,9,cavitary|chest|lung|lung base|lung nodule|mass|nodule|right lower lobe|right lung
+DLT_TRAJ_000031,chest_or_lung,8,7,bone|chest|chest wall|left lung|left upper lung|lingula|lung|mass|nodule|pleura|rib|soft tissue|thickening
+DLT_TRAJ_000032,other,8,6,hypoattenuation|mass|nodule|pelvis|soft tissue
+DLT_TRAJ_000033,chest_or_lung,8,4,chest|lung|lung mass|lung nodule|mass|nodule|right lung|scar|soft tissue
+DLT_TRAJ_000034,chest_or_lung,8,6,anterior mediastinum|calcified|chest|enhancing|mass|mediastinum
+DLT_TRAJ_000035,other,8,4,enlargement|lymph node|lymphadenopathy|paraaortic
+DLT_TRAJ_000036,abdomen_or_liver,8,7,abdomen|lymph node|paraaortic|retroperitoneum|retroperitoneum lymph node
+DLT_TRAJ_000037,chest_or_lung,8,7,anterior mediastinum|chest|mass|mediastinum
+DLT_TRAJ_000038,abdomen_or_liver,8,6,abdomen|abdomen lymph node|blood vessel|enlargement|lymph node|lymphadenopathy|mass|paracaval lymph node|retroperitoneum|retroperitoneum lymph node
+DLT_TRAJ_000039,abdomen_or_liver,8,8,abdomen|lobular|lobular mass|mass|muscle|paraaortic|paraspinal|paraspinal muscle|pelvis|psoas muscle|retroperitoneum
+DLT_TRAJ_000040,chest_or_lung,8,7,cavitary|chest|lung|lung apex|mass|nodule|pleura|right lung|right upper lobe|scar|soft tissue attenuation
+DLT_TRAJ_000041,chest_or_lung,8,7,chest|enlargement|hilum|hilum lymph node|hypoattenuation|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|pretracheal lymph node|soft tissue attenuation|superior mediastinum lymph node
+DLT_TRAJ_000042,other,8,6,calcified|cancer|enhancing|expansile|heterogeneous|indistinct|mass|metastasis|opacity|pelvis
+DLT_TRAJ_000043,chest_or_lung,8,8,chest|consolidation|diffuse|hilum|left lower lobe|left lung|lung|lung mass|lung nodule|mass|nodule|subcentimeter
+DLT_TRAJ_000044,abdomen_or_liver,7,6,abdomen|hypoattenuation|liver|spleen|upper abdomen
+DLT_TRAJ_000045,abdomen_or_liver,7,1,abdomen|biliary system|gallbladder|nodule
+DLT_TRAJ_000046,abdomen_or_liver,7,4,abdomen|lymph node|paraaortic|retroperitoneum|retroperitoneum lymph node|soft tissue attenuation
+DLT_TRAJ_000047,other,7,4,mass|pelvic wall|pelvis
+DLT_TRAJ_000048,other,7,2,external iliac lymph node|iliac lymph node|lymph node|pelvis|pelvis lymph node
+DLT_TRAJ_000049,abdomen_or_liver,7,6,abdomen|cardiophrenic|chest|enhancing|large|mass|nodule|soft tissue|soft tissue attenuation
+DLT_TRAJ_000050,abdomen_or_liver,7,4,abdomen|adenoma|adrenal gland|cancer|mass|metastasis|nodule|retroperitoneum|right adrenal gland|upper abdomen
+DLT_TRAJ_000051,chest_or_lung,7,3,bone|calcified|chest|chest wall|expansile|mass|rib|soft tissue
+DLT_TRAJ_000052,chest_or_lung,7,6,chest|hilum|lymph node|mediastinum|mediastinum lymph node|pretracheal lymph node|superior mediastinum lymph node
+DLT_TRAJ_000053,abdomen_or_liver,7,7,abdomen|heterogeneous|kidney|large|mass|retroperitoneum|right kidney|solid|upper abdomen
+DLT_TRAJ_000054,abdomen_or_liver,7,7,abdomen|conglomerate|heterogeneous|kidney|mass|retroperitoneum|solid|upper abdomen
+DLT_TRAJ_000055,chest_or_lung,7,2,chest|lung|nodule|right lower lobe|right lung
+DLT_TRAJ_000056,chest_or_lung,7,6,blood vessel|chest|ground-glass opacity|lung|lung mass|lung nodule|mass|nodule|opacity|right lower lobe|right lung|subcentimeter
+DLT_TRAJ_000057,abdomen_or_liver,7,6,abdomen|hypoattenuation|kidney|large|liver|mass|retroperitoneum|right kidney|upper abdomen
+DLT_TRAJ_000058,abdomen_or_liver,7,6,abdomen|abdominal wall|anterior abdominal wall|body wall|hypoattenuation|mass|pelvis|urinary bladder
+DLT_TRAJ_000059,abdomen_or_liver,7,7,abdomen|enlargement|large|lymph node|lymphadenopathy|mass|retroperitoneum|retroperitoneum lymph node|upper abdomen
+DLT_TRAJ_000060,abdomen_or_liver,7,7,abdomen|cancer|hypoattenuation|indistinct|liver|mass|metastasis|spiculated|upper abdomen
+DLT_TRAJ_000061,abdomen_or_liver,7,3,abdomen|cancer|liver|metastasis|upper abdomen
+DLT_TRAJ_000062,chest_or_lung,7,7,chest|diaphragm|large|left lower lobe|left lung|lung|lung base|lung mass|lung nodule|mass|nodule
+DLT_TRAJ_000063,abdomen_or_liver,7,7,abdomen|abdomen lymph node|blood vessel|enhancing|hypoattenuation|infiltrate|liver|lymph node|mass|necrosis|nodule|porta Hepatis|porta Hepatis lymph node|retroperitoneum|retroperitoneum lymph node|spleen|upper abdomen
+DLT_TRAJ_000064,abdomen_or_liver,7,6,abdomen|cancer|hilum|large|mass|metastasis|spleen|upper abdomen
+DLT_TRAJ_000065,abdomen_or_liver,7,7,abdomen|hypoattenuation|liver|upper abdomen
+DLT_TRAJ_000066,abdomen_or_liver,7,5,abdomen|cancer|hyperattenuation|liver|metastasis|upper abdomen
+DLT_TRAJ_000067,abdomen_or_liver,7,7,abdomen|calcified|conglomerate|cyst|enlargement|lobular|lobular mass|lymph node|lymphadenopathy|mass|paraaortic|retroperitoneum
+DLT_TRAJ_000068,chest_or_lung,7,5,calcified|chest|enhancing|large|lung|right lower lobe|right lung
+DLT_TRAJ_000069,abdomen_or_liver,7,7,abdomen|hypoattenuation|liver|nonenhancing|upper abdomen
+DLT_TRAJ_000070,abdomen_or_liver,7,7,abdomen|blood vessel|heterogeneous|mass|mesentery|soft tissue
+DLT_TRAJ_000071,chest_or_lung,7,7,chest|left lower lobe|left lung|lobular|lung|lung nodule|mass|nodule
+DLT_TRAJ_000072,other,7,3,lymph node|pelvis|tiny
+DLT_TRAJ_000073,abdomen_or_liver,7,7,abdomen|enlargement|lymph node|lymphadenopathy|paraaortic|retroperitoneum|retroperitoneum lymph node
+DLT_TRAJ_000074,chest_or_lung,6,0,
+DLT_TRAJ_000075,other,6,6,lymph node|pelvis
+DLT_TRAJ_000076,abdomen_or_liver,6,0,
+DLT_TRAJ_000077,other,6,0,
+DLT_TRAJ_000078,other,6,1,lymph node
+DLT_TRAJ_000079,abdomen_or_liver,6,5,abdomen|hypoattenuation|liver|upper abdomen
+DLT_TRAJ_000080,abdomen_or_liver,6,6,abdomen|hypoattenuation|nodule|retroperitoneum|soft tissue
+DLT_TRAJ_000081,chest_or_lung,6,5,chest|enlargement|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|pretracheal lymph node|superior mediastinum|superior mediastinum lymph node
+DLT_TRAJ_000082,abdomen_or_liver,6,6,abdomen|enlargement|hypoattenuation|indistinct|liver|upper abdomen
+DLT_TRAJ_000083,chest_or_lung,6,2,anterior mediastinum|calcified|chest|mass|mediastinum
+DLT_TRAJ_000084,chest_or_lung,6,2,chest|hilum|hilum lymph node|lymph node|mediastinum|mediastinum lymph node|right hilum lymph node
+DLT_TRAJ_000085,chest_or_lung,6,2,chest|lymph node|nodule
+DLT_TRAJ_000086,chest_or_lung,6,0,
+DLT_TRAJ_000087,abdomen_or_liver,6,3,abdomen|enhancing|hypoattenuation|liver|upper abdomen
+DLT_TRAJ_000088,other,6,3,
+DLT_TRAJ_000089,abdomen_or_liver,6,3,abdomen|nodule|paraaortic|retroperitoneum|soft tissue
+DLT_TRAJ_000090,other,6,4,blood vessel|mass|muscle|paraspinal|paraspinal muscle|pelvic wall|pelvis|psoas muscle|soft tissue
+DLT_TRAJ_000091,chest_or_lung,6,4,blood vessel|cardiophrenic|chest|large|mass|nodule
+DLT_TRAJ_000092,chest_or_lung,6,6,axilla|axilla lymph node|chest|chest wall|enlargement|lymph node|lymphadenopathy
+DLT_TRAJ_000093,chest_or_lung,6,3,chest|lymph node|mediastinum|mediastinum lymph node|subcarinal lymph node
+DLT_TRAJ_000094,chest_or_lung,6,4,chest|lung|lung mass|mass|nodule|pleura|right lung|right upper lobe
+DLT_TRAJ_000095,chest_or_lung,6,3,chest|left lung|left upper lung|lung|lung mass|mass|pleura|right lung|right upper lobe
+DLT_TRAJ_000096,chest_or_lung,6,3,chest|left lower lobe|left lung|lung|lung mass|mass|nodule
+DLT_TRAJ_000097,chest_or_lung,6,1,chest|pleura|soft tissue attenuation
+DLT_TRAJ_000098,chest_or_lung,6,5,chest|lung|lung mass|lung nodule|mass|nodule|right lung|right mid lung|right upper lobe
+DLT_TRAJ_000099,chest_or_lung,6,4,chest|hilum|hilum lymph node|large|left hilum lymph node|lymph node|mass|mediastinum|mediastinum lymph node
+DLT_TRAJ_000100,abdomen_or_liver,6,5,abdomen|abdomen lymph node|circumscribed|enlargement|lymph node|lymphadenopathy|porta Hepatis|porta Hepatis lymph node|soft tissue|upper abdomen
+DLT_TRAJ_000101,chest_or_lung,6,5,bone|chest|chest wall|rib|sclerotic|spine|thoracic spine
+DLT_TRAJ_000102,chest_or_lung,6,2,chest|left lower lobe|left lung|left upper lung|lung|mass
+DLT_TRAJ_000103,chest_or_lung,6,5,chest|lung|lung mass|mass|nodule|right lower lobe|right lung|right upper lobe|spiculated
+DLT_TRAJ_000104,abdomen_or_liver,6,5,abdomen|circumscribed|cyst|hypoattenuation|liver|tiny|upper abdomen
+DLT_TRAJ_000105,abdomen_or_liver,6,2,abdomen|adrenal gland|hypoattenuation|nodule|retroperitoneum|right adrenal gland|upper abdomen
+DLT_TRAJ_000106,chest_or_lung,6,4,chest|enlargement|hilum|hilum lymph node|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|right hilum lymph node
+DLT_TRAJ_000107,chest_or_lung,6,5,chest|heterogeneous|lung|lung nodule|nodule|right lung|right upper lobe
+DLT_TRAJ_000108,abdomen_or_liver,6,3,abdomen|adenoma|adrenal gland|left adrenal gland|mass|nodule|retroperitoneum|upper abdomen
+DLT_TRAJ_000109,chest_or_lung,6,5,body wall|chest|chest wall|nodule|soft tissue|subcutaneous
+DLT_TRAJ_000110,other,6,6,hypoattenuation|mass|pelvic wall|pelvis
+DLT_TRAJ_000111,chest_or_lung,6,3,chest|hypoattenuation|left lower lobe|left lung|lung|nodule
+DLT_TRAJ_000112,chest_or_lung,6,5,anterior mediastinum|chest|mass|mediastinum|soft tissue
+DLT_TRAJ_000113,abdomen_or_liver,6,6,abdomen|hypoattenuation|indistinct|liver|mass|upper abdomen
+DLT_TRAJ_000114,abdomen_or_liver,6,5,abdomen|liver|liver mass|mass|upper abdomen
+DLT_TRAJ_000115,other,6,5,enhancing|enlargement|iliac lymph node|large|lymph node|lymphadenopathy|nodule|pelvis|pelvis lymph node
+DLT_TRAJ_000116,abdomen_or_liver,6,4,abdomen|enhancing|hypoattenuation|indistinct|liver|mass|upper abdomen
+DLT_TRAJ_000117,other,6,3,cancer|mass|metastasis|pelvic wall|pelvis
+DLT_TRAJ_000118,abdomen_or_liver,6,6,abdomen|abdominal wall|anterior abdominal wall|body wall|implant|lobular|lobular mass|mass|muscle|pelvic wall|pelvis|soft tissue
+DLT_TRAJ_000119,abdomen_or_liver,6,5,abdomen|calcified|enlargement|hilum|kidney|lymph node|lymphadenopathy|mass|paraaortic|retroperitoneum
+DLT_TRAJ_000120,other,6,4,common iliac lymph node|iliac lymph node|lymph node|pelvis|pelvis lymph node
+DLT_TRAJ_000121,chest_or_lung,6,6,chest|enlargement|hilum|hilum lymph node|left hilum lymph node|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|nodule
+DLT_TRAJ_000122,abdomen_or_liver,6,6,abdomen|mass|mesentery|retroperitoneum
+DLT_TRAJ_000123,chest_or_lung,6,5,chest|left lower lobe|left lung|lung|mass|paraspinal|soft tissue|soft tissue attenuation
+DLT_TRAJ_000124,chest_or_lung,6,5,chest|lung|lung base|mass|pleura|right lower lobe|right lung
+DLT_TRAJ_000125,chest_or_lung,6,5,body wall|bone|chest|chest wall|enhancing|mass|skin|soft tissue|spine|subcutaneous|thoracic spine
+DLT_TRAJ_000126,chest_or_lung,6,5,chest|fissure|left lower lobe|left lung|lung|lung mass|mass
+DLT_TRAJ_000127,chest_or_lung,6,3,chest|enlargement|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node
+DLT_TRAJ_000128,abdomen_or_liver,5,2,abdomen|aorta|blood vessel|lymph node|mass|retroperitoneum|retroperitoneum lymph node
+DLT_TRAJ_000129,abdomen_or_liver,5,2,abdomen|iliac lymph node|lymph node|pelvis|pelvis lymph node|retroperitoneum|tiny
+DLT_TRAJ_000130,other,5,5,mass|pelvis|spiculated
+DLT_TRAJ_000131,other,5,3,lymph node
+DLT_TRAJ_000132,other,5,2,lymph node
+DLT_TRAJ_000133,chest_or_lung,5,2,chest|lymph node|mediastinum|mediastinum lymph node
+DLT_TRAJ_000134,chest_or_lung,5,3,chest|left lower lobe|left lung|lung|mass
+DLT_TRAJ_000135,other,5,3,
+DLT_TRAJ_000136,abdomen_or_liver,5,4,abdomen|adrenal gland|enhancing|enlargement|kidney|left kidney|mass|muscle|nodule|paraspinal|paraspinal muscle|retroperitoneum|soft tissue|upper abdomen
+DLT_TRAJ_000137,chest_or_lung,5,3,blood vessel|chest|enlargement|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node
+DLT_TRAJ_000138,chest_or_lung,5,5,axilla|axilla lymph node|chest|chest wall|enhancing|lymph node|nodule|soft tissue
+DLT_TRAJ_000139,abdomen_or_liver,5,4,abdomen|enhancing|hyperattenuation|mass|pancreas|pancreatic body|retroperitoneum|solid|upper abdomen
+DLT_TRAJ_000140,chest_or_lung,5,3,axilla|axilla lymph node|chest|chest wall|enhancing|enlargement|large|lymph node|lymphadenopathy
+DLT_TRAJ_000141,abdomen_or_liver,5,0,
+DLT_TRAJ_000142,abdomen_or_liver,5,4,abdomen|enhancing|kidney|large|left kidney|mass|retroperitoneum|right kidney|upper abdomen
+DLT_TRAJ_000143,abdomen_or_liver,5,2,abdomen|enhancing|liver|upper abdomen
+DLT_TRAJ_000144,chest_or_lung,5,2,chest|lymph node|mediastinum|mediastinum lymph node
+DLT_TRAJ_000145,other,5,3,common iliac lymph node|lymph node|pelvis|pelvis lymph node
+DLT_TRAJ_000146,other,5,3,mass|pelvis|soft tissue
+DLT_TRAJ_000147,chest_or_lung,5,0,
+DLT_TRAJ_000148,abdomen_or_liver,5,4,abdomen|chest|diaphragm|hypoattenuation|liver|mass|soft tissue|upper abdomen
+DLT_TRAJ_000149,abdomen_or_liver,5,3,abdomen|abdomen lymph node|lymph node|mass|mesentery|mesentery lymph node|peritoneum|soft tissue
+DLT_TRAJ_000150,chest_or_lung,5,1,chest|lymph node|mediastinum|mediastinum lymph node
+DLT_TRAJ_000151,abdomen_or_liver,5,1,abdomen|hypoattenuation|liver|spiculated|upper abdomen
+DLT_TRAJ_000152,abdomen_or_liver,5,4,abdomen|enhancing|heterogeneous|liver|liver mass|mass|upper abdomen
+DLT_TRAJ_000153,abdomen_or_liver,5,2,abdomen|lymph node|retroperitoneum
+DLT_TRAJ_000154,chest_or_lung,5,4,chest|left lower lobe|left lung|left upper lung|lung|nodule
+DLT_TRAJ_000155,abdomen_or_liver,5,4,abdomen|enhancing|heterogeneous|mass|paraaortic|paraspinal|retroperitoneum
+DLT_TRAJ_000156,chest_or_lung,5,2,chest|lung|lung base|opacity|oval|right lung|soft tissue|soft tissue attenuation
+DLT_TRAJ_000157,chest_or_lung,5,4,chest|diffuse|mass|nodule|paraspinal|pleura|thickening
+DLT_TRAJ_000158,chest_or_lung,5,4,chest|lung|lung mass|lung nodule|mass|nodule|right lung|right upper lobe
+DLT_TRAJ_000159,chest_or_lung,5,1,breast|chest|mass|soft tissue
+DLT_TRAJ_000160,chest_or_lung,5,5,anterior mediastinum|chest|hypoattenuation|indistinct|large|lymph node|mass|mediastinum|nodule|paraaortic
+DLT_TRAJ_000161,abdomen_or_liver,5,2,abdomen|mass|mesentery
+DLT_TRAJ_000162,abdomen_or_liver,5,3,abdomen|retroperitoneum
+DLT_TRAJ_000163,abdomen_or_liver,5,4,abdomen|adrenal gland|enlargement|left adrenal gland|mass|retroperitoneum|upper abdomen
+DLT_TRAJ_000164,abdomen_or_liver,5,4,abdomen|adrenal gland|kidney|large|left adrenal gland|left kidney|mass|retroperitoneum
+DLT_TRAJ_000165,abdomen_or_liver,5,2,abdomen|abdomen lymph node|lymph node|retrocrural lymph node
+DLT_TRAJ_000166,chest_or_lung,5,2,fluid|hypoattenuation|subcutaneous
+DLT_TRAJ_000167,abdomen_or_liver,5,2,abdomen|cardiophrenic|chest|lymph node
+DLT_TRAJ_000168,chest_or_lung,5,3,cancer|chest|enlargement|hypoattenuation|lymph node|lymphadenopathy|mediastinum|metastasis
+DLT_TRAJ_000169,chest_or_lung,5,5,cancer|chest|enlargement|hilum|hilum lymph node|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node|metastasis|right hilum lymph node
+DLT_TRAJ_000170,abdomen_or_liver,5,1,abdomen|kidney|left kidney|mass|retroperitoneum
+DLT_TRAJ_000171,abdomen_or_liver,5,4,abdomen|hypoattenuation|kidney|mass|retroperitoneum|right kidney|upper abdomen
+DLT_TRAJ_000172,other,5,5,enlargement|lymph node|lymphadenopathy|mass|pelvic wall|pelvis
+DLT_TRAJ_000173,abdomen_or_liver,5,3,abdomen|liver|upper abdomen
+DLT_TRAJ_000174,chest_or_lung,5,3,chest|left lung|left upper lung|lung|lung nodule|nodule
+DLT_TRAJ_000175,chest_or_lung,5,3,chest|fissure|left lung|left upper lung|lingula|lung|lung nodule|mass|nodule|perihilar
+DLT_TRAJ_000176,chest_or_lung,5,4,chest|lung|lung base|lung nodule|nodule|right lower lobe|right lung
+DLT_TRAJ_000177,abdomen_or_liver,5,2,enhancing|mass
+DLT_TRAJ_000178,chest_or_lung,5,4,chest|lymph node|mediastinum
+DLT_TRAJ_000179,chest_or_lung,5,2,chest|enlargement|lymph node|lymphadenopathy|mass
+DLT_TRAJ_000180,chest_or_lung,5,5,cervix|chest|hilum|hilum lymph node|lymph node|mediastinum|mediastinum lymph node|right hilum lymph node
+DLT_TRAJ_000181,chest_or_lung,5,5,cavitary|chest|left lung|left upper lung|lung|mass
+DLT_TRAJ_000182,abdomen_or_liver,5,5,abdomen|hypoattenuation|liver|upper abdomen
+DLT_TRAJ_000183,abdomen_or_liver,5,2,abdomen|adrenal gland|enhancing|large|left adrenal gland|mass|retroperitoneum|upper abdomen
+DLT_TRAJ_000184,abdomen_or_liver,5,5,abdomen|cancer|hyperattenuation|liver|metastasis|upper abdomen
+DLT_TRAJ_000185,chest_or_lung,5,5,chest|lung|nodule|pleura|right lung|right upper lobe
+DLT_TRAJ_000186,chest_or_lung,5,2,chest|lymph node|mediastinum|mediastinum lymph node|superior mediastinum|superior mediastinum lymph node
+DLT_TRAJ_000187,other,5,4,cancer|mass|metastasis|pelvis
+DLT_TRAJ_000188,chest_or_lung,5,4,breast|chest|lymph node|mediastinum|nodule
+DLT_TRAJ_000189,other,5,5,hypoattenuation|lymph node|mass|pelvis
+DLT_TRAJ_000190,abdomen_or_liver,5,2,abdomen|large|mass|retroperitoneum
+DLT_TRAJ_000191,abdomen_or_liver,5,4,abdomen|cyst|hypoattenuation|liver|lobular|spiculated|upper abdomen
+DLT_TRAJ_000192,chest_or_lung,5,1,chest|lung|lung nodule|nodule|right lung
+DLT_TRAJ_000193,chest_or_lung,5,5,chest|enlargement|hypoattenuation|lymph node|lymphadenopathy|mass|mediastinum|mediastinum lymph node|supraclavicular lymph node
+DLT_TRAJ_000194,chest_or_lung,5,5,chest|lung|lung mass|lung nodule|mass|nodule|right lung|right upper lobe
+DLT_TRAJ_000195,chest_or_lung,5,5,axilla|axilla lymph node|chest|chest wall|enlargement|large|lymph node
+DLT_TRAJ_000196,chest_or_lung,5,3,chest|enlargement|lymph node|lymphadenopathy|mediastinum|mediastinum lymph node
+DLT_TRAJ_000197,chest_or_lung,5,4,chest|left lung|left upper lung|lingula|lung|mass|nodule
+DLT_TRAJ_000198,abdomen_or_liver,5,3,abdomen|large|mass
+DLT_TRAJ_000199,abdomen_or_liver,5,3,abdomen|fluid|hypoattenuation|paraaortic|retroperitoneum
+DLT_TRAJ_000200,chest_or_lung,5,3,chest|lung|mass
+DLT_TRAJ_000201,abdomen_or_liver,5,5,abdomen|lymph node|paraaortic|prominent|retroperitoneum|retroperitoneum lymph node|subcentimeter
+DLT_TRAJ_000202,abdomen_or_liver,5,4,abdomen|enhancing|liver|mass|upper abdomen
+DLT_TRAJ_000203,abdomen_or_liver,5,3,abdomen|hyperattenuation|liver|liver mass|mass|upper abdomen
+DLT_TRAJ_000204,abdomen_or_liver,5,2,abdomen|abdomen lymph node|body wall|lymph node|mesentery|mesentery lymph node|nodule
+DLT_TRAJ_000205,abdomen_or_liver,5,2,abdomen|enhancing|liver|nodule|upper abdomen

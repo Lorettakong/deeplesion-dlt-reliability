@@ -1,0 +1,5 @@
+15552 records; within 0.15 of pixel distance (long, short): [0.99987 0.99987] ; of mm distance: [0.00334 0.0081 ] ; largest pixel gap 0.158 ; x spacing equals y: True
+primary visits 910 largest difference after recalculation 0.049 mm
+five series: 205 129 | repeats in first five 46 excluded 23 kept 23 | primary 182 114
+age, all patients: 6166 up 1525 same 4631 down 10
+age, primary cohort: 728 up 157 same 571 down 0

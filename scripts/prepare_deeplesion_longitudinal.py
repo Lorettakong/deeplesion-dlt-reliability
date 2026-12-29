@@ -80,11 +80,13 @@ class LesionNode:
 
     @property
     def long_axis_mm(self) -> Optional[float]:
-        return self.recist_diameter[0] if len(self.recist_diameter) >= 1 else None
+        # DLT stores RECIST diameters in PIXELS (its README says mm); convert with
+        # the in-plane spacing of the same scan. See tests/test_recist_units.py.
+        return self.recist_diameter[0] * self.spacing[0] if len(self.recist_diameter) >= 1 and self.spacing else None
 
     @property
     def short_axis_mm(self) -> Optional[float]:
-        return self.recist_diameter[1] if len(self.recist_diameter) >= 2 else None
+        return self.recist_diameter[1] * self.spacing[0] if len(self.recist_diameter) >= 2 and self.spacing else None
 
     @property
     def area_proxy_mm2(self) -> Optional[float]:
